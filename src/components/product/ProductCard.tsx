@@ -73,9 +73,9 @@ const ProductCard: React.FC<productProps> = ({ product, isLoading }) => {
             <Image
               src={thumbnailImage}
               alt={title}
-              width={500}
-              height={500}
-              className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+              width={600}
+              height={600}
+              className="w-full h-full object-contain transition-transform duration-700 group-hover:scale-105"
               priority
             />
 
@@ -91,9 +91,9 @@ const ProductCard: React.FC<productProps> = ({ product, isLoading }) => {
                 <Image
                   src={backviewImage}
                   alt={title}
-                  width={500}
-                  height={500}
-                  className="w-full h-full object-cover"
+                  width={600}
+                  height={600}
+                  className="w-full h-full object-contain"
                 />
               </motion.div>
             )}

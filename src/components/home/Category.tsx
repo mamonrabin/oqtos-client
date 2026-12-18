@@ -52,12 +52,12 @@ const Category: React.FC<CategoryProps> = ({ categoryList }) => {
           <SwiperSlide key={category._id}>
             <Link href={`/product?category=${category.slug}`} className="group block">
               {/* Category Image */}
-              <div className="overflow-hidden rounded-md border border-gray-200 bg-gray-50 transition-all duration-300 group-hover:border-primary/40 group-hover:shadow-sm">
+              <div className="overflow-hidden md:w-[110px] md:h-[110px] rounded-md border border-gray-200 bg-gray-50 transition-all duration-300 group-hover:border-primary/40 group-hover:shadow-sm">
                 <Image
                   src={category.image}
                   alt={category.categoryName}
-                  width={80}
-                  height={80}
+                  width={360}
+                  height={360}
                   priority={index === 0}
                   className="h-full w-full rounded-md object-cover transition-transform duration-300 group-hover:scale-105"
                 />

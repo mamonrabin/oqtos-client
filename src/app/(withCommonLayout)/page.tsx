@@ -131,6 +131,8 @@ const Home = async () => {
       />
     ),
 
+    
+
     "Flash Sale": (section) => (
       <FlashSellProducts
         key={section._id}

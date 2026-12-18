@@ -78,8 +78,9 @@ const Banner: React.FC<BannerProps> = ({ mainBanners }) => {
                 <Image
                   src={banner.image}
                   alt={banner.title || "Banner"}
-                  fill
-                  className=""
+                  width={1200}
+                  height={1200}
+                  className="w-full h-full"
                   priority
                 />
               </div>
